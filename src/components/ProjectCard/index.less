@@ -1,7 +1,7 @@
 .project-card {
   display: flex;
   min-width: 0;
-  min-height: 300px;
+  height: 590px;
   flex-direction: column;
   padding: clamp(26px, 3vw, 42px);
   border: 1px solid var(--line);
@@ -109,11 +109,17 @@
 
 @media (max-width: 680px) {
   .project-card {
-    min-height: 270px;
+    height: 700px;
   }
 
   .project-card:hover,
   .project-card:focus-visible {
     transform: translateY(-2px);
+  }
+}
+
+@media (min-width: 681px) and (max-width: 900px) {
+  .project-card {
+    height: 640px;
   }
 }
