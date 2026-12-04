@@ -1,0 +1,28 @@
+.site-shell {
+  --site-gutter: ~"max(clamp(24px, 6vw, 104px), min(165px, calc((100% - 1255px) / 2)))";
+  width: 100%;
+  min-height: 100vh;
+  min-height: 100svh;
+  margin: 0;
+  background: var(--paper);
+}
+
+.site-shell > main > section:not(.contact-section) {
+  padding-right: var(--site-gutter);
+  padding-left: var(--site-gutter);
+}
+
+.skip-link {
+  position: fixed;
+  z-index: 40;
+  top: 12px;
+  left: 12px;
+  padding: 10px 14px;
+  transform: translateY(-160%);
+  background: var(--dark);
+  color: #fff;
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}

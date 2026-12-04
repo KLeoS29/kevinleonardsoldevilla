@@ -1,0 +1,37 @@
+.site-footer {
+  display: flex;
+  flex-direction: column;
+  min-height: 76px;
+  gap: 18px;
+  padding: 25px var(--site-gutter);
+  border-top: 1px solid #526057;
+  background: var(--ink);
+  color: #c5cec7;
+  font: 11px "DM Mono", Consolas, monospace;
+}
+
+.site-footer-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.site-footer a {
+  color: var(--white);
+  text-decoration: none;
+  transition: color 250ms ease;
+}
+
+.site-footer a:hover,
+.site-footer a:focus-visible {
+  color: #a8c4b0;
+}
+
+@media (max-width: 560px) {
+  .site-footer-row {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+  }
+}

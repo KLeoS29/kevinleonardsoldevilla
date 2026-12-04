@@ -1,0 +1,236 @@
+.not-found-page {
+  display: flex;
+  min-height: 100vh;
+  min-height: 100svh;
+  flex-direction: column;
+  background: var(--paper);
+  font-family: "DM Sans", sans-serif;
+}
+
+.not-found-skip-link {
+  position: fixed;
+  z-index: 60;
+  top: 12px;
+  left: 12px;
+  padding: 10px 14px;
+  transform: translateY(-160%);
+  background: var(--dark);
+  color: var(--white);
+}
+
+.not-found-skip-link:focus {
+  transform: translateY(0);
+}
+
+.not-found-header,
+.not-found-footer {
+  flex: none;
+}
+
+.not-found-header {
+  border-bottom: 1px solid var(--line);
+}
+
+.not-found-frame {
+  display: flex;
+  width: 100%;
+  max-width: 1440px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  margin: 0 auto;
+  padding-right: clamp(24px, 6vw, 104px);
+  padding-left: clamp(24px, 6vw, 104px);
+}
+
+.not-found-header .not-found-frame {
+  padding-top: 24px;
+  padding-bottom: 24px;
+}
+
+.not-found-wordmark {
+  color: var(--ink);
+  font: 500 12px/1.4 "DM Mono", monospace;
+  letter-spacing: 0.035em;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.not-found-status {
+  margin: 0;
+  color: var(--muted);
+  font: 11px/1.4 "DM Mono", monospace;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.not-found-main {
+  display: flex;
+  flex: 1 0 auto;
+  min-height: calc(100svh - 142px);
+  align-items: center;
+}
+
+.not-found-section {
+  display: grid;
+  width: 100%;
+  max-width: 1440px;
+  grid-template-columns: minmax(0, 1.35fr) minmax(230px, 0.65fr);
+  gap: clamp(48px, 8vw, 125px);
+  align-items: end;
+  margin: 0 auto;
+  padding: clamp(68px, 10vw, 135px) clamp(24px, 6vw, 104px);
+}
+
+.not-found-index {
+  margin: 0 0 28px;
+  color: var(--accent);
+  font: 500 11px/1.5 "DM Mono", monospace;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.not-found-code {
+  margin: 0 0 20px;
+  font-size: clamp(112px, 20vw, 270px);
+  font-weight: 600;
+  letter-spacing: -0.09em;
+  line-height: 0.8;
+}
+
+.not-found-primary h1 {
+  margin: 0 0 22px;
+  font-size: clamp(38px, 5vw, 68px);
+  font-weight: 600;
+  letter-spacing: -0.045em;
+  line-height: 1.08;
+}
+
+.not-found-description {
+  max-width: 520px;
+  margin: 0 0 34px;
+  color: var(--muted);
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.not-found-aside {
+  align-self: end;
+  padding-top: 22px;
+  border-top: 1px solid var(--line);
+}
+
+.not-found-aside-title {
+  margin: 0;
+  color: var(--accent);
+  font: 500 11px "DM Mono", monospace;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.not-found-aside-copy {
+  margin: 18px 0 0;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.75;
+}
+
+.not-found-details {
+  display: grid;
+  gap: 0;
+  margin: 26px 0 0;
+  padding-top: 26px;
+  border-top: 1px solid var(--line);
+  font: 11px/1.5 "DM Mono", monospace;
+}
+
+.not-found-details > div {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.not-found-details dt {
+  color: var(--muted);
+  font-weight: 400;
+}
+
+.not-found-details dd {
+  margin: 0;
+  color: var(--ink);
+  font-weight: 500;
+  text-align: right;
+}
+
+.not-found-details a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.not-found-link {
+  display: inline-flex;
+  min-height: 48px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 14px 18px;
+  border: 0;
+  background: var(--ink);
+  color: var(--white);
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 250ms ease, transform 250ms ease;
+}
+
+.not-found-link:hover,
+.not-found-link:focus-visible {
+  background: var(--accent);
+  transform: translateY(-2px);
+}
+
+.not-found-link svg {
+  width: 16px;
+  height: 16px;
+}
+
+@media (max-width: 700px) {
+  .not-found-header .not-found-frame {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .not-found-section {
+    grid-template-columns: 1fr;
+    gap: 66px;
+    padding-top: 76px;
+    padding-bottom: 76px;
+  }
+
+  .not-found-code {
+    font-size: clamp(110px, 28vw, 190px);
+  }
+
+  .not-found-aside {
+    max-width: 440px;
+  }
+
+  .not-found-footer .not-found-frame {
+    flex-wrap: wrap;
+    padding-top: 23px;
+    padding-bottom: 23px;
+  }
+}
+
+.not-found-footer {
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font: 11px/1.5 "DM Mono", monospace;
+}
+
+.not-found-footer .not-found-frame {
+  padding-top: 23px;
+  padding-bottom: 23px;
+}

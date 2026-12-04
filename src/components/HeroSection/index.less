@@ -1,0 +1,164 @@
+.hero-section {
+  display: grid;
+  min-height: 100vh;
+  min-height: 100svh;
+  grid-template-columns: minmax(0, 1.35fr) minmax(260px, 0.65fr);
+  align-items: center;
+  gap: clamp(45px, 7vw, 110px);
+  padding-top: clamp(68px, 9vw, 130px);
+  padding-bottom: clamp(78px, 10vw, 140px);
+}
+
+.eyebrow,
+.section-index,
+.project-kicker,
+.profile-kicker,
+.skills-label {
+  margin: 0;
+  color: var(--accent);
+  font: 500 11px/1.5 "DM Mono", Consolas, monospace;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.hero-section .eyebrow {
+  margin-bottom: 25px;
+}
+
+.hero-section h1 {
+  max-width: 820px;
+  margin: 0 0 28px;
+  font-size: clamp(48px, 6vw, 88px);
+  font-weight: 600;
+  letter-spacing: -0.045em;
+  line-height: 1.04;
+}
+
+.hero-role {
+  max-width: 650px;
+  margin: 0 0 22px;
+  color: #414a43;
+  font-size: clamp(18px, 1.8vw, 23px);
+  letter-spacing: -0.02em;
+  line-height: 1.5;
+}
+
+.hero-summary {
+  max-width: 580px;
+  margin: 0 0 32px;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.hero-actions {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+  flex-wrap: wrap;
+}
+
+.text-button {
+  display: inline-flex;
+  min-height: 46px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 14px 18px;
+  border: 1px solid var(--line);
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 200ms ease, color 200ms ease, border-color 200ms ease,
+    transform 200ms ease;
+}
+
+.text-button:not(.text-button--dark) {
+  min-height: auto;
+  gap: 8px;
+  padding: 10px 0;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  color: var(--muted);
+  transition: color 200ms ease, border-color 200ms ease;
+}
+
+.text-button span {
+  transition: transform 200ms ease;
+}
+
+.text-button:hover span,
+.text-button:focus-visible span {
+  transform: translate(2px, -2px);
+}
+
+.text-button:hover,
+.text-button:focus-visible {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.hero-actions .text-button:hover span,
+.hero-actions .text-button:focus-visible span {
+  transform: none;
+}
+
+.text-button:not(.text-button--dark):hover,
+.text-button:not(.text-button--dark):focus-visible {
+  color: var(--ink);
+  border-color: var(--ink);
+}
+
+.text-button--dark {
+  border-color: var(--ink);
+  background: var(--ink);
+  color: var(--white);
+}
+
+.text-button--dark:hover,
+.text-button--dark:focus-visible {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--white);
+  transform: translateY(-2px);
+}
+
+.hero-portrait {
+  width: ~"min(100%, 370px)";
+  justify-self: end;
+  margin: 0;
+}
+
+.hero-portrait img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  border: 1px solid var(--line);
+  background: var(--white);
+  object-fit: contain;
+}
+
+.hero-portrait figcaption {
+  margin-top: 14px;
+  color: var(--muted);
+  font: 11px/1.6 "DM Mono", Consolas, monospace;
+}
+
+@media (max-width: 900px) {
+  .hero-section {
+    gap: 40px;
+  }
+}
+
+@media (max-width: 680px) {
+  .hero-section {
+    grid-template-columns: 1fr;
+    gap: 45px;
+    padding-top: 70px;
+    padding-bottom: 85px;
+  }
+
+  .hero-portrait {
+    justify-self: start;
+  }
+}

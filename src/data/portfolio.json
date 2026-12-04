@@ -1,0 +1,645 @@
+{
+  "site": {
+    "name": "Kevin Leonard D. Soldevilla",
+    "url": "https://kleos29.github.io/kevinleonardsoldevilla",
+    "role": "Senior Full-Stack Web Developer"
+  },
+  "navigation": [
+    { "label": "Projects", "target": "projects" },
+    { "label": "Profile", "target": "about" },
+    { "label": "Expertise", "target": "expertise" },
+    { "label": "How I work", "target": "approach", "externalMark": true },
+    { "label": "Contact", "target": "contact" }
+  ],
+  "hero": {
+    "index": "Practical / Resourceful / Reliable",
+    "title": "Kevin Leonard Soldevilla",
+    "role": "Senior Full-Stack Web Developer | Magento, Shopify, Laravel, PHP, React & Vue.js",
+    "summary": "I believe every project should leave more value behind than it consumes.",
+    "portrait": {
+      "src": "/images/kevin-portrait-optimized.jpg",
+      "alt": "Portrait of Kevin Leonard D. Soldevilla",
+      "caption": "More than 8 years in the industry · Available to start immediately"
+    },
+    "actions": [
+      { "label": "Explore projects", "target": "projects", "style": "dark", "symbol": "↘" },
+      { "label": "Technical expertise", "target": "expertise", "symbol": "↘" }
+    ]
+  },
+  "projects": {
+    "index": "01 / Projects",
+    "title": "Things I've worked on",
+    "intro": "A selection of projects, features, and improvements I've worked on across different platforms.",
+    "pageSize": 6,
+    "items": [
+      {
+        "id": "project-1",
+        "number": "01",
+        "name": "Archant",
+        "url": "https://archant.co.nz/",
+        "category": "Commerce",
+        "image": "/images/archant-homepage.png",
+        "description": "Added custom pages, product features, real-time pricing, payments, and integrations.",
+        "contributions": [
+          "Built a credit application form integrated with the NZBN API.",
+          "Developed a Wovenpanel calculator with separated cart items and real-time pricing.",
+          "Added handle-finish options with real-time prices and separated cart items.",
+          "Created configurable surcharges based on customer groups.",
+          "Integrated PoliPay payments.",
+          "Enhanced NetSuite product and order synchronization."
+        ],
+        "tags": [
+          "NZBN credit form",
+          "Wovenpanel calculator",
+          "Handle-finish pricing",
+          "Group surcharges",
+          "PoliPay",
+          "NetSuite sync"
+        ]
+      },
+      {
+        "id": "project-2",
+        "number": "02",
+        "name": "Weldquip",
+        "url": "https://www.weldquip.com.au/",
+        "category": "Commerce",
+        "image": "/images/weldquip-homepage.png",
+        "description": "Improved pricing, expanded EXO sync, launched a second store, and added analytics.",
+        "contributions": [
+          "Fixed listing/detail price mismatches caused by unit-of-measure and pack-size calculations.",
+          "Enhanced EXO synchronization for products, categories, inventory, and orders.",
+          "Built a second storefront using the shared product catalog.",
+          "Recreated the Figma homepage and aligned other pages with approved mockups.",
+          "Integrated tracking for Google Analytics, Meta Pixel, and HubSpot."
+        ],
+        "tags": [
+          "Listing/detail pricing",
+          "EXO catalog and orders",
+          "Second storefront",
+          "Google Analytics",
+          "Meta Pixel",
+          "HubSpot"
+        ]
+      },
+      {
+        "id": "project-8",
+        "number": "03",
+        "name": "Aurdel",
+        "url": "https://aurdel.com/",
+        "category": "Commerce",
+        "image": "/images/aurdel.png",
+        "description": "Contributed Magento integrations and synchronization work for catalog and search.",
+        "contributions": [
+          "Implemented custom catalog synchronization between Magento and Akeneo.",
+          "Configured custom search synchronization with Clerk.io."
+        ],
+        "tags": [
+          "Magento",
+          "Akeneo",
+          "Clerk.io",
+          "Catalog sync",
+          "Search sync"
+        ]
+      },
+      {
+        "id": "project-9",
+        "number": "04",
+        "name": "Outdoor Adventure",
+        "url": "https://outdooradventure.dk/",
+        "category": "Outdoor Retail",
+        "image": "/images/outdoor-adventure.png",
+        "description": "Customized and optimized product imagery for the Magento storefront.",
+        "contributions": [
+          "Customized and optimized product images for use across the catalog."
+        ],
+        "tags": [
+          "Magento",
+          "Product images",
+          "Image optimization"
+        ]
+      },
+      {
+        "id": "project-10",
+        "number": "05",
+        "name": "Greens Engros",
+        "url": "https://greensengros.dk/",
+        "category": "Commerce",
+        "image": "/images/greensengros.png",
+        "description": "Customized session handling and company account management for the storefront.",
+        "contributions": [
+          "Customized session handling for the Magento storefront.",
+          "Implemented and maintained company account functionality."
+        ],
+        "tags": [
+          "Magento",
+          "Hyvä",
+          "Tailwind CSS",
+          "Alpine.js"
+        ]
+      },
+      {
+        "id": "project-11",
+        "number": "06",
+        "name": "Skyplush",
+        "url": "https://cuddlesandfriends.com/",
+        "category": "Commerce",
+        "image": "/images/skyplush.png",
+        "description": "Customized stock and inventory functionality for the Magento store.",
+        "contributions": [
+          "Customized stock and inventory handling for the Magento storefront."
+        ],
+        "tags": [
+          "Magento",
+          "Stock",
+          "Inventory"
+        ]
+      },
+      {
+        "id": "project-12",
+        "number": "07",
+        "name": "ALED",
+        "url": "https://www.aled.dk/",
+        "category": "Lighting",
+        "image": "/images/aled.png",
+        "description": "Customized CMS content and the Hyvä storefront.",
+        "contributions": [
+          "Customized CMS content for the store.",
+          "Implemented customizations for the Hyvä storefront."
+        ],
+        "tags": [
+          "Magento",
+          "Hyvä",
+          "Tailwind CSS",
+          "Alpine.js"
+        ]
+      },
+      {
+        "id": "project-13",
+        "number": "08",
+        "name": "Ruby Rejser",
+        "url": "https://ruby-rejser.dk/",
+        "category": "Travel",
+        "image": "/images/ruby-rejser.png",
+        "description": "Enhanced and customized a bespoke Magento travel booking system.",
+        "contributions": [
+          "Enhanced and customized the bespoke travel booking system."
+        ],
+        "tags": [
+          "Magento",
+          "Active Campaign"
+        ]
+      },
+      {
+        "id": "project-14",
+        "number": "09",
+        "name": "Sea Travel",
+        "url": "https://www.sea-travel.se/",
+        "category": "Travel",
+        "image": "/images/sea-travel.png",
+        "description": "Enhanced and customized the boat import and booking system.",
+        "contributions": [
+          "Enhanced and customized the boat import and booking system."
+        ],
+        "tags": [
+          "Magento",
+          "Active Campaign"
+        ]
+      },
+      {
+        "id": "project-15",
+        "number": "10",
+        "name": "Kaninus",
+        "url": "https://kaninus.com/",
+        "category": "Commerce",
+        "image": "/images/kaninus.png",
+        "description": "Migrated the store from Magento 1 to OpenMage and continued its development.",
+        "contributions": [
+          "Migrated the web shop from Magento 1 to OpenMage.",
+          "Customized currency behavior for each language.",
+          "Enhanced, extended, and maintained the web shop."
+        ],
+        "tags": [
+          "Magento",
+          "OpenMage",
+          "Multilingual currency"
+        ]
+      },
+      {
+        "id": "project-16",
+        "number": "11",
+        "name": "Snowminds",
+        "url": "https://www.snowmindsstore.com/",
+        "category": "Commerce",
+        "image": "/images/snowminds.png",
+        "description": "Integrated shipping, payment, and third-party provider services.",
+        "contributions": [
+          "Integrated shipping methods and payment gateways.",
+          "Connected third-party providers through their APIs."
+        ],
+        "tags": [
+          "Magento",
+          "GLS",
+          "Shipping",
+          "Payment gateways",
+          "API integration"
+        ]
+      },
+      {
+        "id": "project-17",
+        "number": "12",
+        "name": "Multiseating",
+        "url": "https://www.multiseating.com.au/",
+        "category": "Commerce",
+        "image": "/images/multiseating.png",
+        "description": "Resolved indexing and catalog search issues and continued enhancing the store.",
+        "contributions": [
+          "Debugged and resolved issues affecting indexing and catalog search.",
+          "Enhanced the web shop with additional features and ongoing maintenance."
+        ],
+        "tags": [
+          "Magento",
+          "OpenSearch",
+          "Indexing",
+          "Catalog search"
+        ]
+      },
+      {
+        "id": "project-18",
+        "number": "13",
+        "name": "Imagewear",
+        "url": "https://www.imagewear.dk/",
+        "category": "Commerce",
+        "image": "/images/imagewear.png",
+        "description": "Worked on customer-group pricing, checkout flows, and performance improvements.",
+        "contributions": [
+          "Implemented pricing customized for each customer group.",
+          "Customized cart and checkout flows, pricing rules, and catalog rules.",
+          "Optimized site performance and troubleshot production issues."
+        ],
+        "tags": [
+          "Magento",
+          "Customer-group pricing",
+          "Cart and checkout",
+          "Performance"
+        ]
+      },
+      {
+        "id": "project-19",
+        "number": "14",
+        "name": "Jan-Nygaard",
+        "url": "https://minilease.jan-nygaard.dk/",
+        "category": "Automotive",
+        "image": "/images/jan-nygaard.png",
+        "description": "Maintained imports and enhanced the vehicle catalog and booking form.",
+        "contributions": [
+          "Enhanced and maintained product, user, and media imports.",
+          "Added custom features to the vehicle catalog and booking form."
+        ],
+        "tags": [
+          "Magento",
+          "Catalog",
+          "Booking form",
+          "Data imports"
+        ]
+      },
+      {
+        "id": "project-20",
+        "number": "15",
+        "name": "ByMagnet",
+        "url": "https://bymagnet.com/",
+        "category": "Commerce",
+        "image": "/images/bymagnet.png",
+        "description": "Updated Shopify themes and managed multilingual storefront content.",
+        "contributions": [
+          "Updated theme templates while preserving styling and functionality across devices.",
+          "Managed multilingual content through manual updates and import/export workflows."
+        ],
+        "tags": [
+          "Shopify",
+          "Theme customization",
+          "Responsive design",
+          "Multilingual content"
+        ]
+      },
+      {
+        "id": "project-21",
+        "number": "16",
+        "name": "Staehr Preowned",
+        "url": "https://staehrpreowned.com/",
+        "category": "Automotive",
+        "image": "/images/staehrpreowned.png",
+        "description": "Customized Shopify themes and resolved analytics, tracking, and storefront issues.",
+        "contributions": [
+          "Customized theme templates, added theme settings, and enhanced the storefront.",
+          "Resolved issues with Google Analytics, Consent Mode events, Meta product sync, and other trackers.",
+          "Investigated Shopify app and theme conflicts, coordinating with Shopify Support on storefront issues."
+        ],
+        "tags": [
+          "Shopify",
+          "Usercentrics",
+          "Google Analytics",
+          "Google Consent Mode",
+          "Meta Pixel"
+        ]
+      },
+      {
+        "id": "project-22",
+        "number": "17",
+        "name": "Staehr",
+        "url": "https://staehrgroup.com/",
+        "category": "Commerce",
+        "image": "/images/staehr.png",
+        "description": "Built a retailer portal and a Dropbox-integrated product image downloader.",
+        "contributions": [
+          "Built a retailer portal.",
+          "Created a bulk product image downloader integrated with Dropbox."
+        ],
+        "tags": [
+          "Magento",
+          "Dropbox",
+          "Retailer portal",
+          "Product images"
+        ]
+      },
+      {
+        "id": "project-23",
+        "number": "18",
+        "name": "WriteText.ai - Magento",
+        "url": "https://writetext.ai/magento",
+        "category": "AI & Commerce",
+        "image": "/images/writetextai-magento.png",
+        "description": "Built Magento tools for AI content generation and product data management.",
+        "contributions": [
+          "Developed a custom Magento module for product text generation.",
+          "Customized Magento admin interfaces using UI Components and KnockoutJS.",
+          "Automated product and category attribute management.",
+          "Integrated APIs for AI-powered content generation."
+        ],
+        "tags": [
+          "Magento",
+          "KnockoutJS",
+          "UI Components",
+          "API integration",
+          "AI content generation"
+        ]
+      },
+      {
+        "id": "project-24",
+        "number": "19",
+        "name": "WriteText.ai - Shopify",
+        "url": "https://writetext.ai/shopify",
+        "category": "AI & Commerce",
+        "image": "/images/writetextai-shopify.png",
+        "description": "Built an embedded Shopify admin app for product and collection management.",
+        "contributions": [
+          "Developed an embedded admin app using React and Shopify Polaris.",
+          "Implemented product and collection management using Shopify APIs and GraphQL."
+        ],
+        "tags": [
+          "Shopify",
+          "React",
+          "Shopify Polaris",
+          "GraphQL"
+        ]
+      },
+      {
+        "id": "project-3",
+        "number": "20",
+        "name": "PCHRD COVID-19 Portal",
+        "url": "https://covid19.healthresearch.ph/",
+        "category": "Public Health",
+        "image": "/images/pchrd-covid19-portal.png",
+        "description": "Built a portal where PCHRD shares COVID-19 information and updates.",
+        "tags": [
+          "Laravel Voyager",
+          "Vuetify"
+        ]
+      },
+      {
+        "id": "project-4",
+        "number": "21",
+        "name": "Document Tracking System",
+        "url": "https://dts.pchrd.dost.gov.ph/",
+        "category": "Information Systems",
+        "image": "/images/document-tracking-system.png",
+        "description": "Built an information system to track PCHRD's incoming, outgoing, and internal documents.",
+        "tags": [
+          "Laravel",
+          "Vuetify"
+        ]
+      },
+      {
+        "id": "project-5",
+        "number": "22",
+        "name": "Events Evaluation System",
+        "url": "https://evaluation.pchrd.dost.gov.ph/",
+        "category": "Event Evaluation",
+        "image": "/images/events-evaluation-system.png",
+        "description": "Created an application that collects feedback from attendees of PCHRD events.",
+        "tags": [
+          "AppGini",
+          "jQuery",
+          "AJAX"
+        ]
+      },
+      {
+        "id": "project-6",
+        "number": "23",
+        "name": "Emoji Feedback Platform",
+        "url": "https://www.pchrd.dost.gov.ph/",
+        "category": "Feedback Platform",
+        "image": "/images/emoji-feedback-platform.png",
+        "description": "Combined a Joomla! feedback component, Laravel Lumen API, and Quasar reports for PCHRD.",
+        "tags": [
+          "Joomla!",
+          "Bootstrap",
+          "jQuery",
+          "AJAX",
+          "Laravel Lumen",
+          "Quasar Framework",
+          "Feedback collection",
+          "Reports and analytics"
+        ]
+      },
+      {
+        "id": "project-7",
+        "number": "24",
+        "name": "Invitation System",
+        "category": "Automation",
+        "image": "/images/invitation-system.png",
+        "description": "Automated bulk invitations to PCHRD event invitees through a Google Sheets workflow.",
+        "tags": [
+          "Google Sheets",
+          "Google Apps Script"
+        ]
+      }
+    ]
+  },
+  "profile": {
+    "index": "02 / The profile",
+    "title": "Building with AI, guided by experience.",
+    "kicker": "Background / AI-assisted development",
+    "lead": "I'm a Full-Stack Web Developer with more than 8 years of experience, now incorporating AI into the way I plan, build, and maintain applications.",
+    "copy": [
+      "I use AI-assisted, spec-driven workflows to break down requirements, guide implementation, and handle complex technical challenges. I've worked with tools like Codex, GitHub Copilot, Codeium, Windsurf, and Devin.",
+      "I also create custom skills and instructions for individual projects and my own workflows. AI is part of my development process, but I still make the technical decisions, review the code, troubleshoot issues, and verify the results."
+    ],
+    "metrics": [
+      { "value": "08+", "label": "Years in full-stack web development" },
+      { "value": "05+", "label": "Years with Magento / Adobe Commerce" },
+      { "value": "03+", "label": "Years with AI-assisted development workflows" }
+    ]
+  },
+  "expertise": {
+    "index": "03 / Technical Depth",
+    "title": "Technical expertise.",
+    "intro": "A breakdown of my experience, development practices, and the tools I use.",
+    "groups": [
+      {
+        "title": "Core Web Development",
+        "description": "8 years of experience developing web applications using object-oriented programming and MVC architecture. Experienced in managing Git workflows, including branching strategies, complex merges, conflict resolution, and semantic commits.",
+        "skills": [
+          "PHP",
+          "Object-Oriented Programming",
+          "MVC Architecture",
+          "MySQL",
+          "HTML5",
+          "CSS3",
+          "JavaScript ES6+",
+          "jQuery",
+          "AJAX",
+          "Git"
+        ]
+      },
+      {
+        "title": "AI-Assisted Development",
+        "description": "3 years of experience using AI-assisted, spec-driven development workflows for task planning, code implementation, and verification.",
+        "skills": [
+          "OpenAI Codex",
+          "OpenSpec",
+          "Spec-Driven Development",
+          "AI-Assisted Planning",
+          "Code Implementation",
+          "Code Verification"
+        ]
+      },
+      {
+        "title": "Magento & E-commerce Development",
+        "description": "5 years of experience developing and maintaining e-commerce platforms, implementing custom store functionality, frontend customizations, and platform-specific features.",
+        "skills": [
+          "Magento 1",
+          "Magento 2",
+          "Hyvä",
+          "Tailwind CSS",
+          "Knockout.js",
+          "XML",
+          "Linux"
+        ]
+      },
+      {
+        "title": "Laravel & Modern Frontend Frameworks",
+        "description": "3 years of experience developing web applications, building frontend interfaces, managing application state, and implementing component-based user interfaces.",
+        "skills": [
+          "Laravel",
+          "Vue.js",
+          "Vuex",
+          "Vuetify",
+          "Quasar",
+          "React"
+        ]
+      },
+      {
+        "title": "Shopify Development",
+        "description": "3 years of experience customizing storefront themes, developing embedded applications, and extending Shopify functionality to meet business requirements.",
+        "skills": [
+          "Shopify",
+          "Liquid",
+          "React",
+          "Shopify Polaris"
+        ]
+      },
+      {
+        "title": "API Integration",
+        "description": "Experienced in integrating external services, testing API requests, troubleshooting communication issues, and connecting third-party platforms with application workflows.",
+        "skills": [
+          "REST APIs",
+          "GraphQL",
+          "Postman"
+        ],
+        "examples": [
+          "NZBN API",
+          "NetSuite",
+          "EXO",
+          "PoliPay"
+        ]
+      },
+      {
+        "title": "SEO, Analytics & Performance Optimization",
+        "description": "Experienced in implementing technical SEO, AEO, and GEO practices, optimizing website performance, and configuring analytics, consent management, and marketing tracking integrations.",
+        "skills": [
+          "Technical SEO",
+          "AEO",
+          "GEO",
+          "Website Performance Optimization",
+          "Google Analytics",
+          "Google Tag Manager",
+          "Google Consent Mode",
+          "Meta Pixel",
+          "Usercentrics"
+        ]
+      },
+      {
+        "title": "Quality Assurance & Cross-Device Testing",
+        "description": "Proactively testing and debugging implementations throughout development to identify issues early and minimize QA findings. Experienced in checking functionality and compatibility across different browsers, devices, screen sizes, and operating systems.",
+        "skills": [
+          "BrowserStack",
+          "LambdaTest",
+          "Physical Device Testing",
+          "Cross-Browser Testing",
+          "Responsive Testing",
+          "Cross-Platform Testing",
+          "Debugging"
+        ]
+      }
+    ]
+  },
+  "approach": {
+    "index": "04 / Development approach",
+    "title": "How I work.",
+    "lead": "I take time to understand what each project needs, plan the work carefully, and deliver solutions that are practical and easy to maintain.",
+    "steps": [
+      "Review project requirements and existing implementations before planning changes or introducing new features.",
+      "Break down requirements into manageable tasks, provide realistic estimates, and work toward agreed deadlines.",
+      "Consider existing functionality and dependencies when making changes to avoid introducing unnecessary issues.",
+      "Work closely with designers, QA, project managers, and other teams throughout development.",
+      "Document delivered features and provide clear guidance to help clients use and manage them."
+    ]
+  },
+  "contact": {
+    "index": "05 / Get in touch",
+    "title": "Let's work together.",
+    "email": {
+      "label": "Email",
+      "address": "soldevillakevinleonard@gmail.com"
+    },
+    "availability": "Available immediately for new opportunities, whether leading a project or contributing to an existing team.",
+    "socials": [
+      {
+        "label": "LinkedIn",
+        "href": "https://www.linkedin.com/in/kleos29/",
+        "isPlaceholder": false
+      },
+      {
+        "label": "GitHub",
+        "href": "https://github.com/your-username",
+        "isPlaceholder": true
+      }
+    ],
+    "socialPlaceholderNote": "GitHub profile coming soon."
+  },
+  "seo": {
+    "title": "Kevin Leonard D. Soldevilla — Full-Stack Web Developer",
+    "description": "Creating practical, dependable web solutions designed to leave more value behind than they consume.",
+    "image": "/images/kevin-portrait-optimized.jpg"
+  }
+}

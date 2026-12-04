@@ -1,0 +1,119 @@
+.project-card {
+  display: flex;
+  min-width: 0;
+  min-height: 300px;
+  flex-direction: column;
+  padding: clamp(26px, 3vw, 42px);
+  border: 1px solid var(--line);
+  background: #fbfcfa;
+  cursor: pointer;
+  transition: border-color 250ms ease, transform 250ms ease, box-shadow 250ms ease,
+    background 250ms ease;
+}
+
+.project-card:hover,
+.project-card:focus-visible {
+  border-color: #9eafa3;
+  background: #fff;
+  box-shadow: 0 12px 30px rgba(32, 37, 34, 0.06);
+  transform: translateY(-3px);
+}
+
+.project-card:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.project-kicker {
+  margin-bottom: 20px;
+  color: var(--accent);
+  font: 11px "DM Mono", Consolas, monospace;
+  letter-spacing: 0.03em;
+}
+
+.project-image {
+  display: block;
+  width: 100%;
+  height: clamp(150px, 17vw, 210px);
+  margin: 0 0 25px;
+  background: #e7ece7;
+  filter: saturate(0.75);
+  object-fit: cover;
+  transition: filter 400ms ease, transform 400ms ease;
+}
+
+.project-card:hover .project-image,
+.project-card:focus-visible .project-image {
+  filter: saturate(1);
+  transform: scale(1.01);
+}
+
+.project-copy {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+}
+
+.project-title-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.project-title-row h3 {
+  margin: 0;
+  font-size: clamp(21px, 2vw, 27px);
+  font-weight: 600;
+  letter-spacing: -0.045em;
+  line-height: 1.25;
+}
+
+.project-title-row > span {
+  flex: 0 0 auto;
+  color: var(--accent);
+  font-size: 19px;
+  transition: transform 200ms ease;
+}
+
+.project-card:hover .project-title-row > span,
+.project-card:focus-visible .project-title-row > span {
+  transform: translate(2px, -2px);
+}
+
+.project-copy > p {
+  max-width: 490px;
+  margin: 0 0 28px;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.75;
+}
+
+.project-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin: auto 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.project-tags li {
+  padding: 7px 9px;
+  border: 1px solid var(--line);
+  color: #46554a;
+  font: 11px "DM Mono", Consolas, monospace;
+  line-height: 1.4;
+}
+
+@media (max-width: 680px) {
+  .project-card {
+    min-height: 270px;
+  }
+
+  .project-card:hover,
+  .project-card:focus-visible {
+    transform: translateY(-2px);
+  }
+}

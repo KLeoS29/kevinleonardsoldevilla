@@ -1,0 +1,111 @@
+.contact-section {
+  display: flex;
+  min-height: 100vh;
+  min-height: 100svh;
+  flex-direction: column;
+  justify-content: flex-start;
+  margin: 0;
+  padding: clamp(85px, 10vw, 145px) var(--site-gutter) 30px;
+  background: var(--ink);
+  color: var(--white);
+  scroll-margin-top: 110px;
+}
+
+.contact-section .section-index {
+  margin-bottom: 22px;
+  color: #a8c4b0;
+}
+
+.contact-content {
+  display: grid;
+  grid-template-columns: minmax(0, 54fr) minmax(0, 46fr);
+  column-gap: 0;
+  row-gap: 26px;
+  margin: 30px 0 100px;
+}
+
+.contact-content h2 {
+  grid-column: 1;
+  grid-row: 1;
+  max-width: 850px;
+  margin: 0;
+  font-size: clamp(36px, 4.2vw, 62px);
+  font-weight: 600;
+  letter-spacing: -0.045em;
+  line-height: 1.1;
+}
+
+.contact-details {
+  grid-column: 1;
+  grid-row: 2;
+}
+
+.contact-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.contact-availability {
+  grid-column: 2;
+  grid-row: 1;
+  margin: 0;
+  color: #c5cec7;
+  font-size: 15px;
+  line-height: 1.75;
+}
+
+.contact-links > a {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 13px 16px;
+  border: 1px solid #637168;
+  color: var(--white);
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 250ms ease, border-color 250ms ease, transform 250ms ease;
+}
+
+.contact-links > a:hover,
+.contact-links > a:focus-visible {
+  border-color: #9ebba5;
+  background: var(--accent);
+  transform: translateY(-2px);
+}
+
+.contact-placeholder-note {
+  margin: 18px 0 0;
+  color: #c5cec7;
+  font: 11px/1.6 "DM Mono", Consolas, monospace;
+}
+
+@media (max-width: 900px) {
+  .contact-content {
+    grid-template-columns: 1fr;
+    row-gap: 24px;
+  }
+
+  .contact-availability {
+    grid-column: 1;
+    grid-row: 2;
+  }
+
+  .contact-details {
+    grid-row: 3;
+  }
+}
+
+@media (max-width: 680px) {
+  .contact-section {
+    min-height: 100svh;
+    padding-top: clamp(72px, 12vw, 110px);
+    padding-bottom: 30px;
+    scroll-margin-top: 140px;
+  }
+
+  .contact-content {
+    margin-bottom: 80px;
+  }
+}
