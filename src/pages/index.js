@@ -1,4 +1,5 @@
 import * as React from "react"
+import { withPrefix } from "gatsby"
 import portfolio from "../data/portfolio.json"
 import SiteLayout from "../components/SiteLayout"
 import HeroSection from "../components/HeroSection"
@@ -179,8 +180,8 @@ export function Head() {
   return (
     <>
       <title>{metadata.title}</title>
-      <link rel="icon" href="/favicon.png" type="image/png" sizes="32x32" />
-      <link rel="icon" href="/favicon.ico" type="image/x-icon" />
+      <link rel="icon" href={withPrefix("/favicon.png")} type="image/png" sizes="32x32" />
+      <link rel="icon" href={withPrefix("/favicon.ico")} type="image/x-icon" />
       <meta name="description" content={metadata.description} />
       <meta property="og:type" content={metadata.openGraph.type} />
       <meta property="og:site_name" content={metadata.openGraph.siteName} />

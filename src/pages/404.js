@@ -50,8 +50,8 @@ export function Head() {
   return (
     <>
       <title>{metadata.title}</title>
-      <link rel="icon" href="/favicon.png" type="image/png" sizes="32x32" />
-      <link rel="icon" href="/favicon.ico" type="image/x-icon" />
+      <link rel="icon" href={withPrefix("/favicon.png")} type="image/png" sizes="32x32" />
+      <link rel="icon" href={withPrefix("/favicon.ico")} type="image/x-icon" />
       <meta name="description" content={metadata.description} />
       <meta name="robots" content="noindex,follow" />
       <meta property="og:type" content={metadata.openGraph.type} />
