@@ -49,6 +49,7 @@
           "Enhanced NetSuite product and order synchronization."
         ],
         "tags": [
+          "Magento",
           "NZBN credit form",
           "Wovenpanel calculator",
           "Handle-finish pricing",
@@ -73,6 +74,7 @@
           "Integrated tracking for Google Analytics, Meta Pixel, and HubSpot."
         ],
         "tags": [
+          "Magento",
           "Listing/detail pricing",
           "EXO catalog and orders",
           "Second storefront",
@@ -326,7 +328,7 @@
         "number": "16",
         "name": "Staehr Preowned",
         "url": "https://staehrpreowned.com/",
-        "category": "Automotive",
+        "category": "Commerce",
         "image": "/images/staehrpreowned.png",
         "description": "Customized Shopify themes and resolved analytics, tracking, and storefront issues.",
         "contributions": [
@@ -349,9 +351,9 @@
         "url": "https://staehrgroup.com/",
         "category": "Commerce",
         "image": "/images/staehr.png",
-        "description": "Built a retailer portal and a Dropbox-integrated product image downloader.",
+        "description": "Enhanced the retailer portal and added a Dropbox-integrated product image downloader.",
         "contributions": [
-          "Built a retailer portal.",
+          "Enhancement of the retailer portal.",
           "Created a bulk product image downloader integrated with Dropbox."
         ],
         "tags": [
