@@ -29,16 +29,16 @@
   "projects": {
     "index": "01 / Projects",
     "title": "Things I've worked on",
-    "intro": "A selection of projects, features, and improvements I've worked on across different platforms.",
+    "intro": "A selection of projects, features, and improvements I've worked on across different platforms. Most of my projects are covered by NDAs.",
     "pageSize": 6,
     "items": [
       {
         "id": "project-1",
         "number": "01",
-        "name": "Archant",
-        "url": "https://archant.co.nz/",
+        "name": "Magento B2B Building Supplies Store",
         "category": "Commerce",
-        "image": "/images/archant-homepage.png",
+        "stack": "Magento",
+        "placeholderType": "store",
         "description": "Added custom pages, product features, real-time pricing, payments, and integrations.",
         "contributions": [
           "Built a credit application form integrated with the NZBN API.",
@@ -61,10 +61,10 @@
       {
         "id": "project-2",
         "number": "02",
-        "name": "Weldquip",
-        "url": "https://www.weldquip.com.au/",
+        "name": "Magento Industrial Equipment Store",
         "category": "Commerce",
-        "image": "/images/weldquip-homepage.png",
+        "stack": "Magento",
+        "placeholderType": "store",
         "description": "Improved pricing, expanded EXO sync, launched a second store, and added analytics.",
         "contributions": [
           "Fixed listing/detail price mismatches caused by unit-of-measure and pack-size calculations.",
@@ -86,10 +86,11 @@
       {
         "id": "project-8",
         "number": "03",
-        "name": "Aurdel",
-        "url": "https://aurdel.com/",
+        "name": "Magento Wholesale Commerce Site",
         "category": "Commerce",
+        "stack": "Magento",
         "image": "/images/aurdel.png",
+        "placeholderType": "store",
         "description": "Contributed Magento integrations and synchronization work for catalog and search.",
         "contributions": [
           "Implemented custom catalog synchronization between Magento and Akeneo.",
@@ -106,10 +107,10 @@
       {
         "id": "project-9",
         "number": "04",
-        "name": "Outdoor Adventure",
-        "url": "https://outdooradventure.dk/",
-        "category": "Outdoor Retail",
-        "image": "/images/outdoor-adventure.png",
+        "name": "Magento Outdoor Retail Store",
+        "category": "Commerce",
+        "stack": "Magento",
+        "placeholderType": "store",
         "description": "Customized and optimized product imagery for the Magento storefront.",
         "contributions": [
           "Customized and optimized product images for use across the catalog."
@@ -123,10 +124,10 @@
       {
         "id": "project-10",
         "number": "05",
-        "name": "Greens Engros",
-        "url": "https://greensengros.dk/",
+        "name": "Magento Wholesale Retail Store",
         "category": "Commerce",
-        "image": "/images/greensengros.png",
+        "stack": "Magento",
+        "placeholderType": "store",
         "description": "Customized session handling and company account management for the storefront.",
         "contributions": [
           "Customized session handling for the Magento storefront.",
@@ -142,10 +143,11 @@
       {
         "id": "project-11",
         "number": "06",
-        "name": "Skyplush",
-        "url": "https://cuddlesandfriends.com/",
+        "name": "Magento Toy Store",
         "category": "Commerce",
+        "stack": "Magento",
         "image": "/images/skyplush.png",
+        "placeholderType": "store",
         "description": "Customized stock and inventory functionality for the Magento store.",
         "contributions": [
           "Customized stock and inventory handling for the Magento storefront."
@@ -159,10 +161,10 @@
       {
         "id": "project-12",
         "number": "07",
-        "name": "ALED",
-        "url": "https://www.aled.dk/",
-        "category": "Lighting",
-        "image": "/images/aled.png",
+        "name": "Magento Lighting Store",
+        "category": "Commerce",
+        "stack": "Magento",
+        "placeholderType": "store",
         "description": "Customized CMS content and the Hyvä storefront.",
         "contributions": [
           "Customized CMS content for the store.",
@@ -178,42 +180,46 @@
       {
         "id": "project-13",
         "number": "08",
-        "name": "Ruby Rejser",
-        "url": "https://ruby-rejser.dk/",
+        "name": "Magento Travel Booking Site",
         "category": "Travel",
-        "image": "/images/ruby-rejser.png",
+        "stack": "Magento",
+        "placeholderType": "store",
         "description": "Enhanced and customized a bespoke Magento travel booking system.",
         "contributions": [
           "Enhanced and customized the bespoke travel booking system."
         ],
         "tags": [
           "Magento",
-          "Active Campaign"
+          "Travel commerce",
+          "Booking workflows",
+          "Marketing automation"
         ]
       },
       {
         "id": "project-14",
         "number": "09",
-        "name": "Sea Travel",
-        "url": "https://www.sea-travel.se/",
+        "name": "Magento Boat Booking Store",
         "category": "Travel",
-        "image": "/images/sea-travel.png",
+        "stack": "Magento",
+        "placeholderType": "store",
         "description": "Enhanced and customized the boat import and booking system.",
         "contributions": [
           "Enhanced and customized the boat import and booking system."
         ],
         "tags": [
           "Magento",
-          "Active Campaign"
+          "Travel commerce",
+          "Booking workflows",
+          "Product imports"
         ]
       },
       {
         "id": "project-15",
         "number": "10",
-        "name": "Kaninus",
-        "url": "https://kaninus.com/",
+        "name": "Magento Multilingual Store",
         "category": "Commerce",
-        "image": "/images/kaninus.png",
+        "stack": "Magento",
+        "placeholderType": "store",
         "description": "Migrated the store from Magento 1 to OpenMage and continued its development.",
         "contributions": [
           "Migrated the web shop from Magento 1 to OpenMage.",
@@ -229,10 +235,10 @@
       {
         "id": "project-16",
         "number": "11",
-        "name": "Snowminds",
-        "url": "https://www.snowmindsstore.com/",
+        "name": "Magento Travel Gear Store",
         "category": "Commerce",
-        "image": "/images/snowminds.png",
+        "stack": "Magento",
+        "placeholderType": "store",
         "description": "Integrated shipping, payment, and third-party provider services.",
         "contributions": [
           "Integrated shipping methods and payment gateways.",
@@ -249,10 +255,10 @@
       {
         "id": "project-17",
         "number": "12",
-        "name": "Multiseating",
-        "url": "https://www.multiseating.com.au/",
+        "name": "Magento Furniture Store",
         "category": "Commerce",
-        "image": "/images/multiseating.png",
+        "stack": "Magento",
+        "placeholderType": "store",
         "description": "Resolved indexing and catalog search issues and continued enhancing the store.",
         "contributions": [
           "Debugged and resolved issues affecting indexing and catalog search.",
@@ -268,10 +274,10 @@
       {
         "id": "project-18",
         "number": "13",
-        "name": "Imagewear",
-        "url": "https://www.imagewear.dk/",
+        "name": "Magento Workwear Store",
         "category": "Commerce",
-        "image": "/images/imagewear.png",
+        "stack": "Magento",
+        "placeholderType": "store",
         "description": "Worked on customer-group pricing, checkout flows, and performance improvements.",
         "contributions": [
           "Implemented pricing customized for each customer group.",
@@ -288,10 +294,10 @@
       {
         "id": "project-19",
         "number": "14",
-        "name": "Jan-Nygaard",
-        "url": "https://minilease.jan-nygaard.dk/",
-        "category": "Automotive",
-        "image": "/images/jan-nygaard.png",
+        "name": "Magento Vehicle Booking Site",
+        "category": "Commerce",
+        "stack": "Magento",
+        "placeholderType": "store",
         "description": "Maintained imports and enhanced the vehicle catalog and booking form.",
         "contributions": [
           "Enhanced and maintained product, user, and media imports.",
@@ -307,10 +313,10 @@
       {
         "id": "project-20",
         "number": "15",
-        "name": "ByMagnet",
-        "url": "https://bymagnet.com/",
+        "name": "Shopify Retail Store",
         "category": "Commerce",
-        "image": "/images/bymagnet.png",
+        "stack": "Shopify",
+        "placeholderType": "store",
         "description": "Updated Shopify themes and managed multilingual storefront content.",
         "contributions": [
           "Updated theme templates while preserving styling and functionality across devices.",
@@ -326,10 +332,10 @@
       {
         "id": "project-21",
         "number": "16",
-        "name": "Staehr Preowned",
-        "url": "https://staehrpreowned.com/",
+        "name": "Shopify Preowned Watch Store",
         "category": "Commerce",
-        "image": "/images/staehrpreowned.png",
+        "stack": "Shopify",
+        "placeholderType": "store",
         "description": "Customized Shopify themes and resolved analytics, tracking, and storefront issues.",
         "contributions": [
           "Customized theme templates, added theme settings, and enhanced the storefront.",
@@ -347,10 +353,10 @@
       {
         "id": "project-22",
         "number": "17",
-        "name": "Staehr",
-        "url": "https://staehrgroup.com/",
-        "category": "Commerce",
-        "image": "/images/staehr.png",
+        "name": "Magento Retailer Portal",
+        "category": "Portals",
+        "stack": "Magento",
+        "placeholderType": "portal",
         "description": "Enhanced the retailer portal and added a Dropbox-integrated product image downloader.",
         "contributions": [
           "Enhancement of the retailer portal.",
@@ -366,10 +372,10 @@
       {
         "id": "project-23",
         "number": "18",
-        "name": "WriteText.ai - Magento",
-        "url": "https://writetext.ai/magento",
-        "category": "AI & Commerce",
-        "image": "/images/writetextai-magento.png",
+        "name": "Magento Product Content Extension",
+        "category": "Commerce",
+        "stack": "Magento",
+        "placeholderType": "portal",
         "description": "Built Magento tools for AI content generation and product data management.",
         "contributions": [
           "Developed a custom Magento module for product text generation.",
@@ -388,10 +394,10 @@
       {
         "id": "project-24",
         "number": "19",
-        "name": "WriteText.ai - Shopify",
-        "url": "https://writetext.ai/shopify",
-        "category": "AI & Commerce",
-        "image": "/images/writetextai-shopify.png",
+        "name": "Shopify Product Management App",
+        "category": "Applications",
+        "stack": "Shopify",
+        "placeholderType": "portal",
         "description": "Built an embedded Shopify admin app for product and collection management.",
         "contributions": [
           "Developed an embedded admin app using React and Shopify Polaris.",
@@ -407,11 +413,15 @@
       {
         "id": "project-3",
         "number": "20",
-        "name": "PCHRD COVID-19 Portal",
-        "url": "https://covid19.healthresearch.ph/",
-        "category": "Public Health",
-        "image": "/images/pchrd-covid19-portal.png",
-        "description": "Built a portal where PCHRD shares COVID-19 information and updates.",
+        "name": "Laravel Public Information Portal",
+        "category": "Portals",
+        "stack": "Laravel",
+        "placeholderType": "portal",
+        "description": "Built a portal where the public can access COVID-19 information and updates.",
+        "contributions": [
+          "Implemented content management and information pages.",
+          "Created workflows for publishing timely updates."
+        ],
         "tags": [
           "Laravel Voyager",
           "Vuetify"
@@ -420,11 +430,15 @@
       {
         "id": "project-4",
         "number": "21",
-        "name": "Document Tracking System",
-        "url": "https://dts.pchrd.dost.gov.ph/",
-        "category": "Information Systems",
-        "image": "/images/document-tracking-system.png",
-        "description": "Built an information system to track PCHRD's incoming, outgoing, and internal documents.",
+        "name": "Laravel Document Workflow System",
+        "category": "Workflows",
+        "stack": "Laravel",
+        "placeholderType": "portal",
+        "description": "Built an information system to track incoming, outgoing, and internal documents.",
+        "contributions": [
+          "Implemented document intake, tracking, and status workflows.",
+          "Created interfaces for managing document records."
+        ],
         "tags": [
           "Laravel",
           "Vuetify"
@@ -433,11 +447,15 @@
       {
         "id": "project-5",
         "number": "22",
-        "name": "Events Evaluation System",
-        "url": "https://evaluation.pchrd.dost.gov.ph/",
-        "category": "Event Evaluation",
-        "image": "/images/events-evaluation-system.png",
-        "description": "Created an application that collects feedback from attendees of PCHRD events.",
+        "name": "PHP Event Feedback System",
+        "category": "Applications",
+        "stack": "PHP",
+        "placeholderType": "portal",
+        "description": "Created an application that collects feedback from attendees of events.",
+        "contributions": [
+          "Implemented feedback forms and evaluation workflows.",
+          "Supported data collection and results presentation."
+        ],
         "tags": [
           "AppGini",
           "jQuery",
@@ -447,11 +465,15 @@
       {
         "id": "project-6",
         "number": "23",
-        "name": "Emoji Feedback Platform",
-        "url": "https://www.pchrd.dost.gov.ph/",
-        "category": "Feedback Platform",
-        "image": "/images/emoji-feedback-platform.png",
-        "description": "Combined a Joomla! feedback component, Laravel Lumen API, and Quasar reports for PCHRD.",
+        "name": "PHP Feedback and Reporting Portal",
+        "category": "Portals",
+        "stack": "PHP",
+        "placeholderType": "portal",
+        "description": "Combined a Joomla! feedback component, Laravel Lumen API, and Quasar reports.",
+        "contributions": [
+          "Implemented feedback capture across web experiences.",
+          "Created data-processing and reporting workflows."
+        ],
         "tags": [
           "Joomla!",
           "Bootstrap",
@@ -466,13 +488,19 @@
       {
         "id": "project-7",
         "number": "24",
-        "name": "Invitation System",
+        "name": "Google Sheets Invitation Workflow",
         "category": "Automation",
-        "image": "/images/invitation-system.png",
-        "description": "Automated bulk invitations to PCHRD event invitees through a Google Sheets workflow.",
+        "stack": "Google Apps Script",
+        "placeholderType": "portal",
+        "description": "Automated bulk invitations to event invitees through a Google Sheets workflow.",
+        "contributions": [
+          "Created a spreadsheet-driven process for preparing event invitations.",
+          "Automated repetitive operational steps with scripts."
+        ],
         "tags": [
+          "Google Apps Script",
           "Google Sheets",
-          "Google Apps Script"
+          "Workflow automation"
         ]
       }
     ]

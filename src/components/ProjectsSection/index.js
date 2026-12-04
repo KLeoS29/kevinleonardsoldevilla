@@ -1,7 +1,7 @@
 import React from "react"
-import { withPrefix } from "gatsby"
 import { paginateProjects } from "../../utils/pagination"
 import ProjectCard from "../ProjectCard"
+import ProjectPlaceholder from "../ProjectPlaceholder"
 import "./index.less"
 
 /**
@@ -193,11 +193,10 @@ export default function ProjectsSection({
               <h2 id="modal-title">{activeProject.name}</h2>
             </div>
             <div className="project-dialog-content" ref={projectContentRef}>
-              <img
+              <ProjectPlaceholder
                 className="modal-image"
-                src={withPrefix(activeProject.image)}
-                alt=""
-                loading="lazy"
+                stack={activeProject.stack}
+                type={activeProject.placeholderType}
               />
               <div className="modal-section">
                 <h3>Overview</h3>
@@ -235,16 +234,6 @@ export default function ProjectsSection({
                   Next <span aria-hidden="true">→</span>
                 </button>
               </nav>
-              {activeProject.url && /^https?:\/\//i.test(activeProject.url) && (
-                <a
-                  className="primary-link modal-live"
-                  href={activeProject.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  View live site <span aria-hidden="true">↗</span>
-                </a>
-              )}
             </div>
           </div>
         )}

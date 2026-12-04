@@ -1,5 +1,5 @@
 import React from "react"
-import { withPrefix } from "gatsby"
+import ProjectPlaceholder from "../ProjectPlaceholder"
 import "./index.less"
 
 /**
@@ -35,12 +35,10 @@ export default function ProjectCard({ project, projectIndex, onOpen, className, 
       <p className="project-kicker">
         {project.number} / {project.category}
       </p>
-      <img
+      <ProjectPlaceholder
         className="project-image"
-        src={withPrefix(project.image)}
-        alt=""
-        aria-hidden="true"
-        loading="lazy"
+        stack={project.stack}
+        type={project.placeholderType}
       />
       <div className="project-copy">
         <div className="project-title-row">
